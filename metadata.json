@@ -1,0 +1,5 @@
+{
+  "name": "Mini Game Arcade",
+  "description": "A responsive web application featuring 7 classic mini-games. Play Falling Gems, Space Shooter, Snake, and more directly in your browser on any device.",
+  "requestFramePermissions": []
+}
